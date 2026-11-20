@@ -10,7 +10,7 @@ updates:
     schedule:
       interval: "monthly"
     cooldown:
-    default-days: 5
+      default-days: 5
     versioning-strategy: increase
     groups:
       monthly-batch:
