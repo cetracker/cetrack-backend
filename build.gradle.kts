@@ -9,7 +9,7 @@ plugins {
     id("org.springframework.boot") version "4.1.0"
     id("io.spring.dependency-management") version "1.1.7"
     id("com.gorylenko.gradle-git-properties") version "4.0.1"
-    id("com.google.devtools.ksp") version "2.3.11" // /for kmapper
+    id("com.google.devtools.ksp") version "2.3.14" // /for kmapper
     id("org.openapi.generator") version "7.25.0"
     id("com.github.spotbugs") version "6.5.9"
     checkstyle
@@ -19,7 +19,7 @@ plugins {
 
     id("com.ryandens.javaagent-test") version "0.10.0"
 
-    val kotlinVersion = "2.4.10"
+    val kotlinVersion = "2.4.21"
     kotlin("jvm") version kotlinVersion
     kotlin("plugin.spring") version kotlinVersion
     kotlin("plugin.jpa") version kotlinVersion
