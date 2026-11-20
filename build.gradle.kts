@@ -11,13 +11,13 @@ plugins {
     id("com.gorylenko.gradle-git-properties") version "4.0.1"
     id("com.google.devtools.ksp") version "2.3.14" // /for kmapper
     id("org.openapi.generator") version "7.27.0"
-    id("com.github.spotbugs") version "6.5.9"
+    id("com.github.spotbugs") version "6.5.13"
     checkstyle
     idea
 
     id("com.bmuschko.docker-remote-api") version "10.0.0"
 
-    id("com.ryandens.javaagent-test") version "0.10.0"
+    id("com.ryandens.javaagent-test") version "0.13.0"
 
     val kotlinVersion = "2.4.21"
     kotlin("jvm") version kotlinVersion
@@ -220,12 +220,12 @@ kotlin {
 }
 
 
-val garminFitVersion = "21.205.0"
+val garminFitVersion = "21.222.0"
 val kMapperVersion = "1.3.0"
-val kotlinLoggingVersion = "8.0.4"
-val swaggerVersion = "2.2.54"
-val mockKVersion = "1.14.11"
-val byeBuddyVersion = "1.18.12"
+val kotlinLoggingVersion = "8.0.7"
+val swaggerVersion = "2.2.56"
+val mockKVersion = "1.14.12"
+val byeBuddyVersion = "1.18.17"
 val derbyVersion = "10.17.1.0"
 val commonsCompressVersion = "1.28.0"
 
