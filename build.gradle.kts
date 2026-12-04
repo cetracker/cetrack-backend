@@ -223,7 +223,7 @@ kotlin {
 val garminFitVersion = "21.222.0"
 val kMapperVersion = "1.3.0"
 val kotlinLoggingVersion = "8.0.7"
-val swaggerVersion = "2.2.56"
+val swaggerVersion = "3.0.0"
 val mockKVersion = "1.14.12"
 val byeBuddyVersion = "1.18.17"
 val derbyVersion = "10.17.1.0"
