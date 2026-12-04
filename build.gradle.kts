@@ -10,7 +10,7 @@ plugins {
     id("io.spring.dependency-management") version "1.1.7"
     id("com.gorylenko.gradle-git-properties") version "4.0.1"
     id("com.google.devtools.ksp") version "2.3.14" // /for kmapper
-    id("org.openapi.generator") version "7.27.0"
+    id("org.openapi.generator") version "7.28.0"
     id("com.github.spotbugs") version "6.5.15"
     checkstyle
     idea
