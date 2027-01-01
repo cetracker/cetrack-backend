@@ -19,7 +19,7 @@ plugins {
 
     id("com.ryandens.javaagent-test") version "0.13.0"
 
-    val kotlinVersion = "2.4.21"
+    val kotlinVersion = "2.5.0"
     kotlin("jvm") version kotlinVersion
     kotlin("plugin.spring") version kotlinVersion
     kotlin("plugin.jpa") version kotlinVersion
