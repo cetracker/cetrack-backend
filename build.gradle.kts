@@ -220,7 +220,7 @@ kotlin {
 }
 
 
-val garminFitVersion = "21.222.0"
+val garminFitVersion = "21.223.0"
 val kMapperVersion = "1.3.0"
 val kotlinLoggingVersion = "8.0.7"
 val swaggerVersion = "3.0.0"
